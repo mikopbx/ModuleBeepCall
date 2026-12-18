@@ -10,6 +10,6 @@
   "release_settings": {
     "publish_release": false,
     "changelog_enabled": true,
-    "create_github_release": false
+    "create_github_release": true
   }
 }
