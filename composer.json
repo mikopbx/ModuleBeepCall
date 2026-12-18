@@ -1,0 +1,19 @@
+{
+    "name": "mikopbx/modulebeepcall",
+    "description": "ModuleBeepCall - REST API beep call module for MikoPBX",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ModuleBeepCall\\": "/"
+        }
+    },
+    "type": "application",
+    "license": "GPL-3.0-or-later",
+    "config": {
+        "platform": {
+            "php": "7.4"
+        }
+    }
+}

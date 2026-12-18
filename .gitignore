@@ -1,0 +1,6 @@
+.DS_Store
+vendor/
+db/*.db
+db/*.db-*
+tests/bin/pjsua-linux-*
+.claude/

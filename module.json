@@ -1,0 +1,15 @@
+{
+  "developer": "MIKO",
+  "moduleUniqueID": "ModuleBeepCall",
+  "support_email": "help@miko.ru",
+  "version": "%ModuleVersion%",
+  "min_pbx_version": "2024.1.114",
+  "wiki_links": {
+    "ru": {"https://wiki.mikopbx.com/module-beep-call": "https://docs.mikopbx.com/mikopbx/modules/miko/module-beep-call"}
+  },
+  "release_settings": {
+    "publish_release": false,
+    "changelog_enabled": true,
+    "create_github_release": false
+  }
+}
